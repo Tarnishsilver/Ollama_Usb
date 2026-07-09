@@ -1,0 +1,18 @@
+Manual
+------
+
+1) Insert your USB and open powershell and change the directory to your usb drive's letter
+2) Go to ollama.com/download and run $env:OLLAMA_INSTALL_DIR="<your-usb-drive-letter>:\Ollama"; irm https://ollama.com/install.ps1 | iex
+3) Make directory named "Models"
+4) Then change the directory - "cd Ollama" and start the server using - ".\ollama.exe serve" and then open another powershell and run this: 
+      1) $env:OLLAMA_MODELS="<your-usb-drive-letter>:\Models" 
+      2) pull any model - ".\ollama.exe pull qwen2.5-coder:7b"
+6) Will take some time to download 
+7) Run ".\ollama.exe run qwen2.5-coder:7b"
+4) Make a file named start.bat and add this **start.bat** to the file
+5) Now from next time you can just run "start.bat <model_name>"
+
+Automatic
+---------
+
+script.ps1
